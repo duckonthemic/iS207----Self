@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bài 2 - Giới thiệu & Form liên hệ</title>
+  <link rel="stylesheet" type="text/css" href="styles.css" />
+</head>
+<body>
+  <nav>
+    <ul class="nav-list">
+      <li><a href="#gioi-thieu">Giới thiệu bản thân</a></li>
+      <li><a href="#lien-he">Gửi thông tin & liên hệ</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="gioi-thieu" class="box">
+      <!-- Inline CSS cho màu tiêu đề theo yêu cầu -->
+      <h1 style="color:#CAEDFF;">Trang giới thiệu bản thân</h1>
+      <h2 style="color:#D8B4F8;">Giới thiệu bản thân</h2>
+
+      <img class="avatar" src="https://avatars.githubusercontent.com/u/118231487?s=400&u=60fc8f7811e82a3d2e5e3e51a312379813bc5459&v=4" alt="Ảnh đại diện của tôi" width="120" height="120" />
+
+      <h3 style="color:#FFC7EA;">Thông tin cơ bản</h3>
+      <ul>
+        <li>Tên: Hoàng Bảo Long</li>
+        <li>Năm sinh: 2004</li>
+        <li>Chuyên ngành: Công nghệ thông tin Việt–Nhật</li>
+      </ul>
+
+      <h3 style="color:#FFC7EA;">Sở thích</h3>
+      <h4 style="color:#FFC7EA;">Món ăn</h4>
+      <ol>
+        <li>Dưa hấu</li>
+        <li>Bò nấu thơm</li>
+        <li>Bánh dừa nướng</li>
+      </ol>
+
+      <h4 style="color:#FFC7EA;">Giải trí</h4>
+      <ul>
+        <li><strong>Trò chơi</strong>
+          <ul>
+            <li>TFT</li>
+            <li>Gym</li>
+            <li>Đá bi</li>
+          </ul>
+        </li>
+        <li><strong>Bài hát yêu thích</strong>
+          <ul>
+            <li>Đôi mắt</li>
+            <li>Bối rối</li>
+            <li>Anh lỗi rồi</li>
+          </ul>
+        </li>
+      </ul>
+
+      <!-- BẢNG MỤC TIÊU CỦA BẢN THÂN -->
+      <h3 style="color:#FFC7EA;" id="muc-tieu">Mục tiêu của bản thân</h3>
+      <div class="goals">
+        <table>
+          <thead>
+            <tr>
+              <th>Mục tiêu</th>
+              <th>Thời hạn</th>
+              <th>Hoàn thành</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Trung bình điểm môn web đạt 8.0</td>
+              <td><input type="date" aria-label="Thời hạn mục tiêu 1"></td>
+              <td class="center"><input type="checkbox" aria-label="Hoàn thành mục tiêu 1"></td>
+            </tr>
+            <tr>
+              <td>Chứng chỉ ngoại ngữ đủ chuẩn tốt nghiệp</td>
+              <td><input type="date" aria-label="Thời hạn mục tiêu 2"></td>
+              <td class="center"><input type="checkbox" aria-label="Hoàn thành mục tiêu 2"></td>
+            </tr>
+            <tr>
+              <td>Chọn được công ty với vị trí backend developer</td>
+              <td><input type="date" aria-label="Thời hạn mục tiêu 3"></td>
+              <td class="center"><input type="checkbox" aria-label="Hoàn thành mục tiêu 3"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- PHẦN FORM LIÊN HỆ -->
+    <section id="lien-he" class="box">
+      <h2 style="color:#D8B4F8;">Gửi thông tin và giao lưu cùng tôi</h2>
+
+      <form action="#" method="post" autocomplete="on" class="contact-form">
+        <div class="field">
+          <label for="fullname">Họ và tên *</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Nguyễn Văn A" required minlength="2" autocomplete="name" />
+        </div>
+
+        <div class="field">
+          <label for="email">Email *</label>
+          <input type="email" id="email" name="email" placeholder="ban@example.com" required autocomplete="email" />
+        </div>
+
+        <div class="field">
+          <label for="message">Tin nhắn</label>
+          <textarea id="message" name="message" rows="5" placeholder="Nhập lời nhắn của bạn..."></textarea>
+        </div>
+
+        <fieldset class="field">
+          <legend>Giới tính</legend>
+          <label><input type="radio" name="gender" value="nam" checked /> Nam</label>
+          <label><input type="radio" name="gender" value="nu" /> Nữ</label>
+        </fieldset>
+
+        <fieldset class="field">
+          <legend>Sở thích</legend>
+          <label><input type="checkbox" name="hobby" value="nghe-nhac" /> Nghe nhạc</label>
+          <label><input type="checkbox" name="hobby" value="boi-loi" /> Bơi lội</label>
+          <label><input type="checkbox" name="hobby" value="bien" /> Biển</label>
+        </fieldset>
+
+        <div class="field">
+          <label for="major">Ngành</label>
+          <select id="major" name="major">
+            <option value="KHMT">Khoa học Máy tính</option>
+            <option value="KTPM">Kỹ thuật Phần mềm</option>
+            <option value="HTTT">Hệ thống Thông tin</option>
+            <option value="AI">Trí tuệ Nhân tạo</option>
+          </select>
+        </div>
+
+        <div class="actions">
+          <button type="submit">Gửi</button>
+          <button type="reset">Xóa</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 22520807 Hoàng Bảo Long</p>
+  </footer>
+</body>
+</html>
